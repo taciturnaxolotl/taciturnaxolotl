@@ -5,20 +5,20 @@ When not doing school or working on a random project, I enjoy working on hardwar
 #### 🏗️  The latest repos I've pushed to
 
 - [`crushling`](https://github.com/taciturnaxolotl/crushling) - _so cuuuuute 💖_ **(today)**
+- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(today)**
 - [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(today)**
-- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(1 day ago)**
+- [`stoker`](https://github.com/taciturnaxolotl/stoker) - _super fast nix deploys_ **(today)**
 - [`status`](https://github.com/taciturnaxolotl/status) - _my own status page_ **(2 days ago)**
 - [`holy-guacamole`](https://github.com/taciturnaxolotl/holy-guacamole) - _meltybrain avacado 🥑_ **(2 days ago)**
 - [`slackline`](https://github.com/taciturnaxolotl/slackline) - _slack api for gleam_ **(3 days ago)**
 - [`fantasy`](https://github.com/charmbracelet/fantasy) - _Build AI agents with Go. Multiple providers, multiple models, one API. 🧙_ **(5 days ago)**
-- [`cedarengine`](https://github.com/taciturnaxolotl/cedarengine) - _data_ **(5 days ago)**
 
 #### 📦  My latest projects
 
+- [`shutter-plus-plus`](https://github.com/taciturnaxolotl/shutter-plus-plus) - _fancy sony camera app_
+- [`stoker`](https://github.com/taciturnaxolotl/stoker) - _super fast nix deploys_
 - [`kibli`](https://github.com/taciturnaxolotl/kibli) - _arkit chess experiments_
 - [`lune`](https://github.com/taciturnaxolotl/lune) - _a fancy ios browser for me_
-- [`hunter`](https://github.com/taciturnaxolotl/hunter) - _hunting_
-- [`doomacracy`](https://github.com/taciturnaxolotl/doomacracy) - _doom on an fpga_
 
 #### 🪧  The latest posts from [`dunkirk.sh`](https://dunkirk.sh)
 
@@ -30,20 +30,20 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 ```text
 💾 Languages:
-unknown     34h 5m 34s    ████████████████████░░░░░  78.99%
-Go          3h 1m 10s     ██░░░░░░░░░░░░░░░░░░░░░░░  7.00%
-Markdown    2h 0m 42s     ██░░░░░░░░░░░░░░░░░░░░░░░  4.66%
-Gleam       1h 34m 33s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.65%
-Nix         44m 19s       █░░░░░░░░░░░░░░░░░░░░░░░░  1.71%
+unknown     37h 22m 5s    ███████████████████░░░░░░  75.85%
+Go          4h 4m 4s      ███░░░░░░░░░░░░░░░░░░░░░░  8.26%
+Markdown    2h 25m 18s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.92%
+Gleam       1h 34m 33s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.20%
+Nix         1h 23m 35s    █░░░░░░░░░░░░░░░░░░░░░░░░  2.83%
 
 💼 Projects:
-crush       16h 3m 4s     ██████████░░░░░░░░░░░░░░░  36.87%
-crushling   14h 39m 15s   █████████░░░░░░░░░░░░░░░░  33.66%
-dots        3h 57m 57s    ███░░░░░░░░░░░░░░░░░░░░░░  9.11%
-slackline   2h 54m 2s     ██░░░░░░░░░░░░░░░░░░░░░░░  6.66%
-test        1h 40m 54s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.86%
+crush       17h 11m 6s    █████████░░░░░░░░░░░░░░░░  34.52%
+crushling   14h 58m 15s   ████████░░░░░░░░░░░░░░░░░  30.07%
+dots        5h 42m 49s    ███░░░░░░░░░░░░░░░░░░░░░░  11.48%
+slackline   2h 54m 2s     ██░░░░░░░░░░░░░░░░░░░░░░░  5.83%
+test        2h 17m 3s     ██░░░░░░░░░░░░░░░░░░░░░░░  4.59%
 
-Total: 34 hrs 8 mins
+Total: 37 hrs 30 mins
 ```
 
 #### 📮  Want to say hi?
