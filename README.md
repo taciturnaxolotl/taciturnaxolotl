@@ -4,9 +4,9 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 #### 🏗️  The latest repos I've pushed to
 
-- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(1 day ago)**
-- [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(1 day ago)**
+- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(today)**
 - [`slackline`](https://github.com/taciturnaxolotl/slackline) - _slack api for gleam_ **(1 day ago)**
+- [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(1 day ago)**
 - [`x`](https://github.com/charmbracelet/x) - _Charm experimental packages_ **(1 day ago)**
 - [`crushling`](https://github.com/taciturnaxolotl/crushling) - _so cuuuuute 💖_ **(1 day ago)**
 - [`stoker`](https://github.com/taciturnaxolotl/stoker) - _super fast nix deploys_ **(2 days ago)**
@@ -30,20 +30,20 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 ```text
 💾 Languages:
-unknown     40h 0m 59s    ███████████████████░░░░░░  73.64%
-Go          6h 7m 1s      ███░░░░░░░░░░░░░░░░░░░░░░  11.26%
-Markdown    2h 10m 24s    █░░░░░░░░░░░░░░░░░░░░░░░░  4.00%
-Nix         1h 53m 50s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.49%
-Gleam       1h 24m 48s    █░░░░░░░░░░░░░░░░░░░░░░░░  2.60%
+unknown     39h 32m 16s   ███████████████████░░░░░░  73.92%
+Go          6h 0m 50s     ███░░░░░░░░░░░░░░░░░░░░░░  11.24%
+Markdown    2h 2m 9s      █░░░░░░░░░░░░░░░░░░░░░░░░  3.81%
+Nix         1h 53m 50s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.55%
+Gleam       1h 24m 48s    █░░░░░░░░░░░░░░░░░░░░░░░░  2.64%
 
 💼 Projects:
-crush       19h 50m 37s   █████████░░░░░░░░░░░░░░░░  35.53%
-crushling   12h 21m 33s   ██████░░░░░░░░░░░░░░░░░░░  22.13%
-dots        9h 42m 59s    █████░░░░░░░░░░░░░░░░░░░░  17.40%
-stoker      5h 21m 53s    ███░░░░░░░░░░░░░░░░░░░░░░  9.61%
-test        2h 36m 19s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.66%
+crush       19h 56m 0s    ██████████░░░░░░░░░░░░░░░  36.10%
+crushling   11h 57m 25s   ██████░░░░░░░░░░░░░░░░░░░  21.65%
+dots        9h 32m 27s    █████░░░░░░░░░░░░░░░░░░░░  17.28%
+stoker      5h 21m 53s    ███░░░░░░░░░░░░░░░░░░░░░░  9.72%
+test        2h 36m 19s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.72%
 
-Total: 40 hrs 12 mins
+Total: 39 hrs 43 mins
 ```
 
 #### 📮  Want to say hi?
