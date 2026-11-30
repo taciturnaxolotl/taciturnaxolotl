@@ -4,14 +4,14 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 #### 🏗️  The latest repos I've pushed to
 
-- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(today)**
-- [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(today)**
-- [`x`](https://github.com/charmbracelet/x) - _Charm experimental packages_ **(today)**
-- [`stoker`](https://github.com/taciturnaxolotl/stoker) - _super fast nix deploys_ **(1 day ago)**
-- [`shutter-plus-plus`](https://github.com/taciturnaxolotl/shutter-plus-plus) - _fancy sony camera app_ **(1 day ago)**
+- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(1 day ago)**
+- [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(1 day ago)**
+- [`slackline`](https://github.com/taciturnaxolotl/slackline) - _slack api for gleam_ **(1 day ago)**
+- [`x`](https://github.com/charmbracelet/x) - _Charm experimental packages_ **(1 day ago)**
 - [`crushling`](https://github.com/taciturnaxolotl/crushling) - _so cuuuuute 💖_ **(1 day ago)**
-- [`status`](https://github.com/taciturnaxolotl/status) - _my own status page_ **(3 days ago)**
-- [`holy-guacamole`](https://github.com/taciturnaxolotl/holy-guacamole) - _meltybrain avacado 🥑_ **(3 days ago)**
+- [`stoker`](https://github.com/taciturnaxolotl/stoker) - _super fast nix deploys_ **(2 days ago)**
+- [`shutter-plus-plus`](https://github.com/taciturnaxolotl/shutter-plus-plus) - _fancy sony camera app_ **(2 days ago)**
+- [`status`](https://github.com/taciturnaxolotl/status) - _my own status page_ **(4 days ago)**
 
 #### 📦  My latest projects
 
@@ -30,20 +30,20 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 ```text
 💾 Languages:
-unknown     38h 40m 45s   ███████████████████░░░░░░  73.71%
-Go          6h 7m 1s      ███░░░░░░░░░░░░░░░░░░░░░░  11.66%
-Markdown    2h 8m 24s     ██░░░░░░░░░░░░░░░░░░░░░░░  4.08%
-Nix         1h 38m 15s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.12%
-Gleam       1h 20m 30s    █░░░░░░░░░░░░░░░░░░░░░░░░  2.56%
+unknown     40h 0m 59s    ███████████████████░░░░░░  73.64%
+Go          6h 7m 1s      ███░░░░░░░░░░░░░░░░░░░░░░  11.26%
+Markdown    2h 10m 24s    █░░░░░░░░░░░░░░░░░░░░░░░░  4.00%
+Nix         1h 53m 50s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.49%
+Gleam       1h 24m 48s    █░░░░░░░░░░░░░░░░░░░░░░░░  2.60%
 
 💼 Projects:
-crush       19h 4m 56s    █████████░░░░░░░░░░░░░░░░  35.53%
-crushling   12h 7m 34s    ██████░░░░░░░░░░░░░░░░░░░  22.58%
-dots        9h 0m 51s     █████░░░░░░░░░░░░░░░░░░░░  16.78%
-stoker      5h 21m 53s    ███░░░░░░░░░░░░░░░░░░░░░░  9.99%
-test        2h 34m 19s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.79%
+crush       19h 50m 37s   █████████░░░░░░░░░░░░░░░░  35.53%
+crushling   12h 21m 33s   ██████░░░░░░░░░░░░░░░░░░░  22.13%
+dots        9h 42m 59s    █████░░░░░░░░░░░░░░░░░░░░  17.40%
+stoker      5h 21m 53s    ███░░░░░░░░░░░░░░░░░░░░░░  9.61%
+test        2h 36m 19s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.66%
 
-Total: 38 hrs 52 mins
+Total: 40 hrs 12 mins
 ```
 
 #### 📮  Want to say hi?
