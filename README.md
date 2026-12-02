@@ -4,21 +4,21 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 #### 🏗️  The latest repos I've pushed to
 
-- [`overpass`](https://github.com/taciturnaxolotl/overpass) - _gas tracking without the ads_ **(1 day ago)**
 - [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(1 day ago)**
-- [`crushling`](https://github.com/taciturnaxolotl/crushling) - _so cuuuuute 💖_ **(2 days ago)**
-- [`x`](https://github.com/charmbracelet/x) - _Charm experimental packages_ **(2 days ago)**
-- [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(2 days ago)**
-- [`slackline`](https://github.com/taciturnaxolotl/slackline) - _slack api for gleam_ **(2 days ago)**
-- [`shutter-plus-plus`](https://github.com/taciturnaxolotl/shutter-plus-plus) - _fancy sony camera app_ **(3 days ago)**
-- [`stoker`](https://github.com/taciturnaxolotl/stoker) - _super fast nix deploys_ **(3 days ago)**
+- [`zera`](https://github.com/taciturnaxolotl/zera) - _my new site v4?_ **(1 day ago)**
+- [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(1 day ago)**
+- [`overpass`](https://github.com/taciturnaxolotl/overpass) - _gas tracking without the ads_ **(2 days ago)**
+- [`crushling`](https://github.com/taciturnaxolotl/crushling) - _so cuuuuute 💖_ **(3 days ago)**
+- [`slackline`](https://github.com/taciturnaxolotl/slackline) - _slack api for gleam_ **(3 days ago)**
+- [`x`](https://github.com/charmbracelet/x) - _Charm experimental packages_ **(3 days ago)**
+- [`stoker`](https://github.com/taciturnaxolotl/stoker) - _super fast nix deploys_ **(4 days ago)**
 
 #### 📦  My latest projects
 
+- [`aoc-2026`](https://github.com/taciturnaxolotl/aoc-2026) - _advent of code 2026_
 - [`shutter-plus-plus`](https://github.com/taciturnaxolotl/shutter-plus-plus) - _fancy sony camera app_
 - [`stoker`](https://github.com/taciturnaxolotl/stoker) - _super fast nix deploys_
 - [`kibli`](https://github.com/taciturnaxolotl/kibli) - _arkit chess experiments_
-- [`lune`](https://github.com/taciturnaxolotl/lune) - _a fancy ios browser for me_
 
 #### 🪧  The latest posts from [`dunkirk.sh`](https://dunkirk.sh)
 
@@ -30,20 +30,20 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 ```text
 💾 Languages:
-unknown     38h 14m 6s   ███████████████████░░░░░░  74.58%
-Go          6h 2m 31s    ███░░░░░░░░░░░░░░░░░░░░░░  11.79%
-Nix         1h 53m 50s   █░░░░░░░░░░░░░░░░░░░░░░░░  3.70%
-Markdown    1h 50m 7s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.58%
-Swift       48m 39s      █░░░░░░░░░░░░░░░░░░░░░░░░  1.58%
+unknown      40h 34m 56s   ███████████████████░░░░░░  74.25%
+Go           6h 4m 37s     ███░░░░░░░░░░░░░░░░░░░░░░  11.12%
+Nix          1h 59m 11s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.63%
+Markdown     1h 52m 7s     █░░░░░░░░░░░░░░░░░░░░░░░░  3.42%
+TypeScript   1h 0m 5s      █░░░░░░░░░░░░░░░░░░░░░░░░  1.83%
 
 💼 Projects:
-crush       21h 2m 35s   ██████████░░░░░░░░░░░░░░░  39.63%
-crushling   10h 0m 55s   █████░░░░░░░░░░░░░░░░░░░░  18.86%
-dots        9h 26m 23s   █████░░░░░░░░░░░░░░░░░░░░  17.78%
-stoker      5h 21m 53s   ███░░░░░░░░░░░░░░░░░░░░░░  10.10%
-test        2h 1m 16s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.81%
+crush        21h 38m 36s   ██████████░░░░░░░░░░░░░░░  38.58%
+crushling    10h 0m 55s    █████░░░░░░░░░░░░░░░░░░░░  17.85%
+dots         9h 53m 45s    █████░░░░░░░░░░░░░░░░░░░░  17.64%
+stoker       5h 21m 53s    ███░░░░░░░░░░░░░░░░░░░░░░  9.56%
+test         2h 18m 34s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.12%
 
-Total: 38 hrs 25 mins
+Total: 40 hrs 53 mins
 ```
 
 #### 📮  Want to say hi?
