@@ -4,14 +4,14 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 #### 🏗️  The latest repos I've pushed to
 
-- [`hyper-vscode`](https://github.com/charmbracelet/hyper-vscode) - _using hyper in vscode!_ **(today)**
-- [`zera`](https://github.com/taciturnaxolotl/zera) - _my new site v4?_ **(1 day ago)**
-- [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(1 day ago)**
-- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(1 day ago)**
-- [`overpass`](https://github.com/taciturnaxolotl/overpass) - _gas tracking without the ads_ **(2 days ago)**
-- [`slackline`](https://github.com/taciturnaxolotl/slackline) - _slack api for gleam_ **(3 days ago)**
-- [`x`](https://github.com/charmbracelet/x) - _Charm experimental packages_ **(3 days ago)**
-- [`crushling`](https://github.com/taciturnaxolotl/crushling) - _so cuuuuute 💖_ **(3 days ago)**
+- [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(today)**
+- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(today)**
+- [`fantasy`](https://github.com/charmbracelet/fantasy) - _Build AI agents with Go. Multiple providers, multiple models, one API. 🧙_ **(today)**
+- [`hyper-vscode`](https://github.com/charmbracelet/hyper-vscode) - _using hyper in vscode!_ **(1 day ago)**
+- [`unowheel`](https://github.com/taciturnaxolotl/unowheel) - _onewheel ios app_ **(1 day ago)**
+- [`zera`](https://github.com/taciturnaxolotl/zera) - _my new site v4?_ **(2 days ago)**
+- [`overpass`](https://github.com/taciturnaxolotl/overpass) - _gas tracking without the ads_ **(3 days ago)**
+- [`crushling`](https://github.com/taciturnaxolotl/crushling) - _so cuuuuute 💖_ **(4 days ago)**
 
 #### 📦  My latest projects
 
@@ -30,20 +30,20 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 ```text
 💾 Languages:
-unknown      39h 19m 44s   ██████████████████░░░░░░░  71.74%
-Go           6h 18m 36s    ███░░░░░░░░░░░░░░░░░░░░░░  11.51%
-Nix          2h 1m 11s     █░░░░░░░░░░░░░░░░░░░░░░░░  3.68%
-Markdown     2h 0m 15s     █░░░░░░░░░░░░░░░░░░░░░░░░  3.66%
-TypeScript   1h 53m 42s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.46%
+unknown      34h 0m 4s     ██████████████████░░░░░░░  69.03%
+Go           5h 19m 7s     ███░░░░░░░░░░░░░░░░░░░░░░  10.80%
+TypeScript   2h 57m 51s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.02%
+Markdown     1h 54m 11s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.86%
+Nix          1h 43m 33s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.50%
 
 💼 Projects:
-crush        21h 20m 2s    ██████████░░░░░░░░░░░░░░░  39.08%
-dots         10h 4m 4s     █████░░░░░░░░░░░░░░░░░░░░  18.44%
-crushling    6h 57m 54s    ████░░░░░░░░░░░░░░░░░░░░░  12.76%
-stoker       5h 21m 53s    ███░░░░░░░░░░░░░░░░░░░░░░  9.83%
-test         2h 10m 29s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.98%
+crush        16h 27m 49s   █████████░░░░░░░░░░░░░░░░  33.93%
+dots         9h 31m 37s    █████░░░░░░░░░░░░░░░░░░░░  19.64%
+crushling    5h 42m 37s    ███░░░░░░░░░░░░░░░░░░░░░░  11.77%
+stoker       5h 21m 53s    ███░░░░░░░░░░░░░░░░░░░░░░  11.06%
+aoc-2026     2h 45m 20s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.68%
 
-Total: 40 hrs 4 mins
+Total: 35 hrs 25 mins
 ```
 
 #### 📮  Want to say hi?
