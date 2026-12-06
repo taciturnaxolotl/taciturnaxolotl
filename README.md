@@ -4,14 +4,14 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 #### 🏗️  The latest repos I've pushed to
 
-- [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(today)**
-- [`stoker`](https://github.com/taciturnaxolotl/stoker) - _super fast nix deploys_ **(today)**
-- [`aoc-2026`](https://github.com/taciturnaxolotl/aoc-2026) - _advent of code 2026_ **(today)**
-- [`shutter-plus-plus`](https://github.com/taciturnaxolotl/shutter-plus-plus) - _fancy sony camera app_ **(2 days ago)**
-- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(2 days ago)**
-- [`fantasy`](https://github.com/charmbracelet/fantasy) - _Build AI agents with Go. Multiple providers, multiple models, one API. 🧙_ **(2 days ago)**
-- [`mycu`](https://github.com/taciturnaxolotl/mycu) - _faster and less aggrevating mycu_ **(2 days ago)**
-- [`hyper-vscode`](https://github.com/charmbracelet/hyper-vscode) - _using hyper in vscode!_ **(3 days ago)**
+- [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(1 day ago)**
+- [`stoker`](https://github.com/taciturnaxolotl/stoker) - _super fast nix deploys_ **(1 day ago)**
+- [`aoc-2026`](https://github.com/taciturnaxolotl/aoc-2026) - _advent of code 2026_ **(1 day ago)**
+- [`shutter-plus-plus`](https://github.com/taciturnaxolotl/shutter-plus-plus) - _fancy sony camera app_ **(3 days ago)**
+- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(3 days ago)**
+- [`fantasy`](https://github.com/charmbracelet/fantasy) - _Build AI agents with Go. Multiple providers, multiple models, one API. 🧙_ **(3 days ago)**
+- [`mycu`](https://github.com/taciturnaxolotl/mycu) - _faster and less aggrevating mycu_ **(3 days ago)**
+- [`hyper-vscode`](https://github.com/charmbracelet/hyper-vscode) - _using hyper in vscode!_ **(4 days ago)**
 
 #### 📦  My latest projects
 
@@ -30,20 +30,20 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 ```text
 💾 Languages:
-unknown      29h 8m 41s    ████████████████░░░░░░░░░  63.52%
-TypeScript   5h 21m 50s    ███░░░░░░░░░░░░░░░░░░░░░░  11.69%
-Go           4h 58m 2s     ███░░░░░░░░░░░░░░░░░░░░░░  10.83%
-Markdown     1h 41m 29s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.69%
-Nix          1h 31m 28s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.32%
+unknown          30h 47m 49s   █████████████████░░░░░░░░  64.25%
+TypeScript       5h 43m 37s    ███░░░░░░░░░░░░░░░░░░░░░░  11.95%
+Go               4h 58m 2s     ███░░░░░░░░░░░░░░░░░░░░░░  10.36%
+Markdown         1h 43m 29s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.60%
+Nix              1h 31m 28s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.18%
 
 💼 Projects:
-crush        10h 33m 43s   ███████░░░░░░░░░░░░░░░░░░  24.12%
-dots         10h 26m 1s    ██████░░░░░░░░░░░░░░░░░░░  23.83%
-stoker       6h 10m 57s    ████░░░░░░░░░░░░░░░░░░░░░  14.12%
-aoc-2026     4h 55m 40s    ███░░░░░░░░░░░░░░░░░░░░░░  11.25%
-crushling    1h 51m 43s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.25%
+dots             10h 54m 13s   ██████░░░░░░░░░░░░░░░░░░░  23.66%
+crush            10h 35m 43s   ██████░░░░░░░░░░░░░░░░░░░  22.99%
+stoker           6h 10m 57s    ████░░░░░░░░░░░░░░░░░░░░░  13.42%
+aoc-2026         4h 55m 40s    ███░░░░░░░░░░░░░░░░░░░░░░  10.69%
+kierans-canvas   2h 5m 17s     ██░░░░░░░░░░░░░░░░░░░░░░░  4.53%
 
-Total: 31 hrs 48 mins
+Total: 33 hrs 27 mins
 ```
 
 #### 📮  Want to say hi?
