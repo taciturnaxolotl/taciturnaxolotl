@@ -4,14 +4,14 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 #### 🏗️  The latest repos I've pushed to
 
-- [`aoc-2026`](https://github.com/taciturnaxolotl/aoc-2026) - _advent of code 2026_ **(1 day ago)**
-- [`stoker`](https://github.com/taciturnaxolotl/stoker) - _super fast nix deploys_ **(1 day ago)**
 - [`kierans-canvas`](https://github.com/taciturnaxolotl/kierans-canvas) - _making canvas nicer to use :)_ **(1 day ago)**
-- [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(1 day ago)**
-- [`mycu`](https://github.com/taciturnaxolotl/mycu) - _faster and less aggrevating mycu_ **(3 days ago)**
-- [`fantasy`](https://github.com/charmbracelet/fantasy) - _Build AI agents with Go. Multiple providers, multiple models, one API. 🧙_ **(3 days ago)**
-- [`shutter-plus-plus`](https://github.com/taciturnaxolotl/shutter-plus-plus) - _fancy sony camera app_ **(3 days ago)**
-- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(3 days ago)**
+- [`aoc-2026`](https://github.com/taciturnaxolotl/aoc-2026) - _advent of code 2026_ **(1 day ago)**
+- [`zera`](https://github.com/taciturnaxolotl/zera) - _my new site v4?_ **(1 day ago)**
+- [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(2 days ago)**
+- [`stoker`](https://github.com/taciturnaxolotl/stoker) - _super fast nix deploys_ **(2 days ago)**
+- [`mycu`](https://github.com/taciturnaxolotl/mycu) - _faster and less aggrevating mycu_ **(4 days ago)**
+- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(4 days ago)**
+- [`fantasy`](https://github.com/charmbracelet/fantasy) - _Build AI agents with Go. Multiple providers, multiple models, one API. 🧙_ **(4 days ago)**
 
 #### 📦  My latest projects
 
@@ -30,20 +30,20 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 ```text
 💾 Languages:
-unknown          22h 27m 55s   █████████████████░░░░░░░░  64.86%
-TypeScript       6h 28m 49s    █████░░░░░░░░░░░░░░░░░░░░  18.71%
-Go               2h 16m 2s     ██░░░░░░░░░░░░░░░░░░░░░░░  6.55%
-Markdown         55m 29s       █░░░░░░░░░░░░░░░░░░░░░░░░  2.67%
-Swift            50m 5s        █░░░░░░░░░░░░░░░░░░░░░░░░  2.41%
+unknown          24h 25m 0s   █████████████████░░░░░░░░  65.14%
+TypeScript       7h 12m 6s    █████░░░░░░░░░░░░░░░░░░░░  19.21%
+Go               2h 16m 2s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.05%
+Markdown         59m 29s      █░░░░░░░░░░░░░░░░░░░░░░░░  2.64%
+Swift            50m 5s       █░░░░░░░░░░░░░░░░░░░░░░░░  2.23%
 
 💼 Projects:
-crush            7h 55m 6s     ███████░░░░░░░░░░░░░░░░░░  25.66%
-dots             5h 53m 29s    █████░░░░░░░░░░░░░░░░░░░░  19.09%
-aoc-2026         5h 44m 13s    █████░░░░░░░░░░░░░░░░░░░░  18.59%
-kierans-canvas   2h 38m 3s     ███░░░░░░░░░░░░░░░░░░░░░░  8.54%
-hyper-vscode     1h 13m 8s     █░░░░░░░░░░░░░░░░░░░░░░░░  3.95%
+crush            7h 55m 6s    ██████░░░░░░░░░░░░░░░░░░░  23.92%
+aoc-2026         6h 9m 26s    █████░░░░░░░░░░░░░░░░░░░░  18.60%
+dots             5h 53m 29s   █████░░░░░░░░░░░░░░░░░░░░  17.80%
+kierans-canvas   4h 15m 48s   ████░░░░░░░░░░░░░░░░░░░░░  12.88%
+hyper-vscode     1h 13m 8s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.68%
 
-Total: 25 hrs 11 mins
+Total: 27 hrs 18 mins
 ```
 
 #### 📮  Want to say hi?
