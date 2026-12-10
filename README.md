@@ -4,21 +4,21 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 #### 🏗️  The latest repos I've pushed to
 
-- [`kierans-canvas`](https://github.com/taciturnaxolotl/kierans-canvas) - _making canvas nicer to use :)_ **(today)**
-- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(today)**
+- [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(today)**
+- [`slackline`](https://github.com/taciturnaxolotl/slackline) - _slack api for gleam_ **(today)**
 - [`crushling`](https://github.com/taciturnaxolotl/crushling) - _so cuuuuute 💖_ **(today)**
-- [`slackline`](https://github.com/taciturnaxolotl/slackline) - _slack api for gleam_ **(1 day ago)**
-- [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(1 day ago)**
-- [`zera`](https://github.com/taciturnaxolotl/zera) - _my new site v4?_ **(1 day ago)**
-- [`stoker`](https://github.com/taciturnaxolotl/stoker) - _super fast nix deploys_ **(1 day ago)**
-- [`cachet`](https://github.com/taciturnaxolotl/cachet) - _a cache for slack profile pictures and emojis_ **(1 day ago)**
+- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(1 day ago)**
+- [`imbue`](https://github.com/taciturnaxolotl/imbue) - _oss media client for jellyfin and ios_ **(1 day ago)**
+- [`kierans-canvas`](https://github.com/taciturnaxolotl/kierans-canvas) - _making canvas nicer to use :)_ **(1 day ago)**
+- [`zera`](https://github.com/taciturnaxolotl/zera) - _my new site v4?_ **(2 days ago)**
+- [`stoker`](https://github.com/taciturnaxolotl/stoker) - _super fast nix deploys_ **(2 days ago)**
 
 #### 📦  My latest projects
 
+- [`imbue`](https://github.com/taciturnaxolotl/imbue) - _oss media client for jellyfin and ios_
 - [`kierans-canvas`](https://github.com/taciturnaxolotl/kierans-canvas) - _making canvas nicer to use :)_
 - [`aoc-2026`](https://github.com/taciturnaxolotl/aoc-2026) - _advent of code 2026_
 - [`shutter-plus-plus`](https://github.com/taciturnaxolotl/shutter-plus-plus) - _fancy sony camera app_
-- [`stoker`](https://github.com/taciturnaxolotl/stoker) - _super fast nix deploys_
 
 #### 🪧  The latest posts from [`dunkirk.sh`](https://dunkirk.sh)
 
@@ -30,20 +30,20 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 ```text
 💾 Languages:
-unknown          22h 13m 25s   ███████████████░░░░░░░░░░  59.80%
-TypeScript       7h 40m 33s    ██████░░░░░░░░░░░░░░░░░░░  20.66%
-Go               2h 59m 13s    ███░░░░░░░░░░░░░░░░░░░░░░  8.04%
-Markdown         1h 17m 17s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.47%
-CSS              40m 38s       █░░░░░░░░░░░░░░░░░░░░░░░░  1.82%
+unknown          23h 51m 7s   ████████████████░░░░░░░░░  61.30%
+TypeScript       7h 45m 58s   █████░░░░░░░░░░░░░░░░░░░░  19.96%
+Go               2h 39m 13s   ██░░░░░░░░░░░░░░░░░░░░░░░  6.82%
+Markdown         1h 19m 35s   █░░░░░░░░░░░░░░░░░░░░░░░░  3.41%
+CSS              48m 29s      █░░░░░░░░░░░░░░░░░░░░░░░░  2.08%
 
 💼 Projects:
-kierans-canvas   6h 8m 40s     █████░░░░░░░░░░░░░░░░░░░░  19.67%
-aoc-2026         5h 30m 55s    █████░░░░░░░░░░░░░░░░░░░░  17.66%
-dots             5h 28m 9s     █████░░░░░░░░░░░░░░░░░░░░  17.51%
-crush            4h 15m 19s    ████░░░░░░░░░░░░░░░░░░░░░  13.62%
-crushling        2h 38m 31s    ███░░░░░░░░░░░░░░░░░░░░░░  8.46%
+kierans-canvas   8h 22m 49s   ██████░░░░░░░░░░░░░░░░░░░  23.78%
+dots             5h 1m 9s     ████░░░░░░░░░░░░░░░░░░░░░  14.24%
+crushling        4h 43m 11s   ████░░░░░░░░░░░░░░░░░░░░░  13.39%
+aoc-2026         4h 37m 59s   ████░░░░░░░░░░░░░░░░░░░░░  13.15%
+crush            3h 40m 14s   ███░░░░░░░░░░░░░░░░░░░░░░  10.42%
 
-Total: 25 hrs 2 mins
+Total: 26 hrs 14 mins
 ```
 
 #### 📮  Want to say hi?
