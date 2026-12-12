@@ -4,14 +4,14 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 #### 🏗️  The latest repos I've pushed to
 
-- [`imbue`](https://github.com/taciturnaxolotl/imbue) - _oss media client for jellyfin and ios_ **(today)**
+- [`imbue`](https://github.com/taciturnaxolotl/imbue) - _oss media client for jellyfin and ios_ **(1 day ago)**
 - [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(1 day ago)**
-- [`slackline`](https://github.com/taciturnaxolotl/slackline) - _slack api for gleam_ **(1 day ago)**
-- [`kierans-canvas`](https://github.com/taciturnaxolotl/kierans-canvas) - _making canvas nicer to use :)_ **(1 day ago)**
-- [`crushling`](https://github.com/taciturnaxolotl/crushling) - _so cuuuuute 💖_ **(1 day ago)**
-- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(2 days ago)**
-- [`stoker`](https://github.com/taciturnaxolotl/stoker) - _super fast nix deploys_ **(3 days ago)**
-- [`cachet`](https://github.com/taciturnaxolotl/cachet) - _a cache for slack profile pictures and emojis_ **(3 days ago)**
+- [`slackline`](https://github.com/taciturnaxolotl/slackline) - _slack api for gleam_ **(2 days ago)**
+- [`kierans-canvas`](https://github.com/taciturnaxolotl/kierans-canvas) - _making canvas nicer to use :)_ **(2 days ago)**
+- [`crushling`](https://github.com/taciturnaxolotl/crushling) - _so cuuuuute 💖_ **(2 days ago)**
+- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(3 days ago)**
+- [`stoker`](https://github.com/taciturnaxolotl/stoker) - _super fast nix deploys_ **(4 days ago)**
+- [`cachet`](https://github.com/taciturnaxolotl/cachet) - _a cache for slack profile pictures and emojis_ **(4 days ago)**
 
 #### 📦  My latest projects
 
@@ -30,20 +30,20 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 ```text
 💾 Languages:
-unknown          27h 1m 41s   █████████████████░░░░░░░░  66.29%
-TypeScript       6h 25m 29s   ████░░░░░░░░░░░░░░░░░░░░░  15.76%
-Go               2h 36m 3s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.38%
-Markdown         1h 17m 55s   █░░░░░░░░░░░░░░░░░░░░░░░░  3.18%
-CSS              46m 19s      █░░░░░░░░░░░░░░░░░░░░░░░░  1.89%
+unknown          27h 29m 25s   ██████████████████░░░░░░░  69.33%
+TypeScript       5h 21m 40s    ████░░░░░░░░░░░░░░░░░░░░░  13.52%
+Go               1h 59m 17s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.01%
+Markdown         1h 15m 46s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.18%
+CSS              46m 19s       █░░░░░░░░░░░░░░░░░░░░░░░░  1.95%
 
 💼 Projects:
-kierans-canvas   8h 34m 6s    ██████░░░░░░░░░░░░░░░░░░░  22.49%
-imbue            5h 42m 39s   ████░░░░░░░░░░░░░░░░░░░░░  14.99%
-crush            5h 39m 52s   ████░░░░░░░░░░░░░░░░░░░░░  14.87%
-crushling        4h 59m 53s   ████░░░░░░░░░░░░░░░░░░░░░  13.12%
-dots             4h 53m 16s   ████░░░░░░░░░░░░░░░░░░░░░  12.83%
+kierans-canvas   8h 34m 6s     ██████░░░░░░░░░░░░░░░░░░░  22.67%
+crush            7h 39m 30s    ██████░░░░░░░░░░░░░░░░░░░  20.26%
+imbue            5h 46m 35s    ████░░░░░░░░░░░░░░░░░░░░░  15.28%
+crushling        5h 1m 53s     ████░░░░░░░░░░░░░░░░░░░░░  13.31%
+dots             3h 53m 52s    ███░░░░░░░░░░░░░░░░░░░░░░  10.31%
 
-Total: 28 hrs 43 mins
+Total: 28 hrs 22 mins
 ```
 
 #### 📮  Want to say hi?
