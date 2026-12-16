@@ -4,9 +4,9 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 #### 🏗️  The latest repos I've pushed to
 
-- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(1 day ago)**
+- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(today)**
+- [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(today)**
 - [`imbue`](https://github.com/taciturnaxolotl/imbue) - _oss media client for jellyfin and ios_ **(1 day ago)**
-- [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(2 days ago)**
 - [`turnout`](https://github.com/df1317/turnout) - _sir says fill out your availability_ **(2 days ago)**
 - [`x`](https://github.com/charmbracelet/x) - _Charm experimental packages_ **(2 days ago)**
 - [`kierans-canvas`](https://github.com/taciturnaxolotl/kierans-canvas) - _making canvas nicer to use :)_ **(6 days ago)**
@@ -30,20 +30,20 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 ```text
 💾 Languages:
-unknown          28h 36m 49s   █████████████████████░░░░  80.89%
-TypeScript       2h 27m 33s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.95%
-Swift            39m 43s       █░░░░░░░░░░░░░░░░░░░░░░░░  1.87%
-Go               38m 47s       █░░░░░░░░░░░░░░░░░░░░░░░░  1.83%
-CSS              36m 9s        █░░░░░░░░░░░░░░░░░░░░░░░░  1.70%
+unknown          33h 31m 17s   ████████████████████░░░░░  78.32%
+TypeScript       2h 27m 33s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.75%
+Go               2h 2m 16s     ██░░░░░░░░░░░░░░░░░░░░░░░  4.76%
+Markdown         1h 2m 10s     █░░░░░░░░░░░░░░░░░░░░░░░░  2.42%
+Swift            39m 43s       █░░░░░░░░░░░░░░░░░░░░░░░░  1.55%
 
 💼 Projects:
-crush            15h 28m 10s   ███████████░░░░░░░░░░░░░░  42.57%
-imbue            6h 19m 56s    █████░░░░░░░░░░░░░░░░░░░░  17.43%
-kierans-canvas   4h 16m 19s    ███░░░░░░░░░░░░░░░░░░░░░░  11.76%
-crushling        3h 26m 8s     ███░░░░░░░░░░░░░░░░░░░░░░  9.45%
-cedarlogic       1h 57m 55s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.41%
+crush            20h 5m 48s    ████████████░░░░░░░░░░░░░  44.71%
+imbue            6h 19m 56s    ████░░░░░░░░░░░░░░░░░░░░░  14.09%
+kierans-canvas   4h 16m 19s    ███░░░░░░░░░░░░░░░░░░░░░░  9.50%
+crushling        4h 15m 58s    ███░░░░░░░░░░░░░░░░░░░░░░  9.49%
+cedarlogic       3h 21m 42s    ██░░░░░░░░░░░░░░░░░░░░░░░  7.48%
 
-Total: 28 hrs 38 mins
+Total: 33 hrs 33 mins
 ```
 
 #### 📮  Want to say hi?
