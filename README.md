@@ -4,7 +4,7 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 #### 🏗️  The latest repos I've pushed to
 
-- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(1 day ago)**
+- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(today)**
 - [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(1 day ago)**
 - [`slackline`](https://github.com/taciturnaxolotl/slackline) - _slack api for gleam_ **(1 day ago)**
 - [`crushling`](https://github.com/taciturnaxolotl/crushling) - _so cuuuuute 💖_ **(1 day ago)**
@@ -30,20 +30,20 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 ```text
 💾 Languages:
-unknown      32h 52m 16s   █████████████████████░░░░  80.45%
-Go           2h 40m 26s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.54%
-TypeScript   1h 37m 52s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.99%
-Markdown     52m 25s       █░░░░░░░░░░░░░░░░░░░░░░░░  2.14%
-Swift        43m 36s       █░░░░░░░░░░░░░░░░░░░░░░░░  1.78%
+unknown      33h 2m 50s   █████████████████████░░░░  80.53%
+Go           2h 40m 26s   ██░░░░░░░░░░░░░░░░░░░░░░░  6.52%
+TypeScript   1h 37m 52s   █░░░░░░░░░░░░░░░░░░░░░░░░  3.97%
+Markdown     52m 25s      █░░░░░░░░░░░░░░░░░░░░░░░░  2.13%
+Swift        43m 36s      █░░░░░░░░░░░░░░░░░░░░░░░░  1.77%
 
 💼 Projects:
-crush        21h 53m 10s   ████████████░░░░░░░░░░░░░  46.83%
-imbue        6h 7m 55s     ████░░░░░░░░░░░░░░░░░░░░░  13.12%
-charm        4h 16m 50s    ███░░░░░░░░░░░░░░░░░░░░░░  9.16%
-cedarlogic   3h 29m 21s    ██░░░░░░░░░░░░░░░░░░░░░░░  7.47%
-crushling    2h 24m 8s     ██░░░░░░░░░░░░░░░░░░░░░░░  5.14%
+crush        22h 3m 45s   ████████████░░░░░░░░░░░░░  47.03%
+imbue        6h 7m 55s    ████░░░░░░░░░░░░░░░░░░░░░  13.07%
+charm        4h 16m 50s   ███░░░░░░░░░░░░░░░░░░░░░░  9.12%
+cedarlogic   3h 29m 21s   ██░░░░░░░░░░░░░░░░░░░░░░░  7.44%
+crushling    2h 24m 8s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.12%
 
-Total: 32 hrs 54 mins
+Total: 33 hrs 5 mins
 ```
 
 #### 📮  Want to say hi?
