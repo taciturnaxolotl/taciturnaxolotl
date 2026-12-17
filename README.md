@@ -5,13 +5,13 @@ When not doing school or working on a random project, I enjoy working on hardwar
 #### 🏗️  The latest repos I've pushed to
 
 - [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(today)**
-- [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(1 day ago)**
+- [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(today)**
+- [`imbue`](https://github.com/taciturnaxolotl/imbue) - _oss media client for jellyfin and ios_ **(today)**
+- [`turtle`](https://github.com/charmbracelet/turtle) - _🐢 The Charm™ Shell Toolkit_ **(1 day ago)**
 - [`slackline`](https://github.com/taciturnaxolotl/slackline) - _slack api for gleam_ **(1 day ago)**
 - [`crushling`](https://github.com/taciturnaxolotl/crushling) - _so cuuuuute 💖_ **(1 day ago)**
-- [`imbue`](https://github.com/taciturnaxolotl/imbue) - _oss media client for jellyfin and ios_ **(1 day ago)**
 - [`turnout`](https://github.com/df1317/turnout) - _sir says fill out your availability_ **(3 days ago)**
 - [`x`](https://github.com/charmbracelet/x) - _Charm experimental packages_ **(3 days ago)**
-- [`kierans-canvas`](https://github.com/taciturnaxolotl/kierans-canvas) - _making canvas nicer to use :)_ **(1 week ago)**
 
 #### 📦  My latest projects
 
@@ -30,20 +30,20 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 ```text
 💾 Languages:
-unknown      33h 2m 50s   █████████████████████░░░░  80.53%
-Go           2h 40m 26s   ██░░░░░░░░░░░░░░░░░░░░░░░  6.52%
-TypeScript   1h 37m 52s   █░░░░░░░░░░░░░░░░░░░░░░░░  3.97%
-Markdown     52m 25s      █░░░░░░░░░░░░░░░░░░░░░░░░  2.13%
-Swift        43m 36s      █░░░░░░░░░░░░░░░░░░░░░░░░  1.77%
+unknown      36h 34m 8s   ████████████████████░░░░░  79.77%
+Go           2h 52m 31s   ██░░░░░░░░░░░░░░░░░░░░░░░  6.27%
+TypeScript   1h 37m 52s   █░░░░░░░░░░░░░░░░░░░░░░░░  3.56%
+Markdown     1h 23m 50s   █░░░░░░░░░░░░░░░░░░░░░░░░  3.05%
+Swift        1h 8m 15s    █░░░░░░░░░░░░░░░░░░░░░░░░  2.48%
 
 💼 Projects:
-crush        22h 3m 45s   ████████████░░░░░░░░░░░░░  47.03%
-imbue        6h 7m 55s    ████░░░░░░░░░░░░░░░░░░░░░  13.07%
-charm        4h 16m 50s   ███░░░░░░░░░░░░░░░░░░░░░░  9.12%
-cedarlogic   3h 29m 21s   ██░░░░░░░░░░░░░░░░░░░░░░░  7.44%
-crushling    2h 24m 8s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.12%
+crush        24h 9m 4s    ████████████░░░░░░░░░░░░░  44.77%
+imbue        7h 22m 33s   ████░░░░░░░░░░░░░░░░░░░░░  13.67%
+charm        5h 48m 3s    ███░░░░░░░░░░░░░░░░░░░░░░  10.75%
+cedarlogic   3h 37m 21s   ██░░░░░░░░░░░░░░░░░░░░░░░  6.72%
+crushling    2h 34m 37s   ██░░░░░░░░░░░░░░░░░░░░░░░  4.78%
 
-Total: 33 hrs 5 mins
+Total: 36 hrs 35 mins
 ```
 
 #### 📮  Want to say hi?
