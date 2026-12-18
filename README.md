@@ -4,14 +4,14 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 #### 🏗️  The latest repos I've pushed to
 
-- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(today)**
-- [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(today)**
-- [`imbue`](https://github.com/taciturnaxolotl/imbue) - _oss media client for jellyfin and ios_ **(today)**
-- [`turtle`](https://github.com/charmbracelet/turtle) - _🐢 The Charm™ Shell Toolkit_ **(1 day ago)**
-- [`slackline`](https://github.com/taciturnaxolotl/slackline) - _slack api for gleam_ **(1 day ago)**
-- [`crushling`](https://github.com/taciturnaxolotl/crushling) - _so cuuuuute 💖_ **(1 day ago)**
-- [`turnout`](https://github.com/df1317/turnout) - _sir says fill out your availability_ **(3 days ago)**
-- [`x`](https://github.com/charmbracelet/x) - _Charm experimental packages_ **(3 days ago)**
+- [`userscripts`](https://github.com/taciturnaxolotl/userscripts) - _kieran's fancy userscripts_ **(1 day ago)**
+- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(1 day ago)**
+- [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(1 day ago)**
+- [`zera`](https://github.com/taciturnaxolotl/zera) - _my new site v4?_ **(1 day ago)**
+- [`imbue`](https://github.com/taciturnaxolotl/imbue) - _oss media client for jellyfin and ios_ **(1 day ago)**
+- [`turtle`](https://github.com/charmbracelet/turtle) - _🐢 The Charm™ Shell Toolkit_ **(2 days ago)**
+- [`slackline`](https://github.com/taciturnaxolotl/slackline) - _slack api for gleam_ **(2 days ago)**
+- [`crushling`](https://github.com/taciturnaxolotl/crushling) - _so cuuuuute 💖_ **(2 days ago)**
 
 #### 📦  My latest projects
 
@@ -30,20 +30,20 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 ```text
 💾 Languages:
-unknown      36h 34m 8s   ████████████████████░░░░░  79.77%
-Go           2h 52m 31s   ██░░░░░░░░░░░░░░░░░░░░░░░  6.27%
-TypeScript   1h 37m 52s   █░░░░░░░░░░░░░░░░░░░░░░░░  3.56%
-Markdown     1h 23m 50s   █░░░░░░░░░░░░░░░░░░░░░░░░  3.05%
-Swift        1h 8m 15s    █░░░░░░░░░░░░░░░░░░░░░░░░  2.48%
+unknown      39h 46m 2s    ████████████████████░░░░░  76.97%
+Go           4h 35m 42s    ███░░░░░░░░░░░░░░░░░░░░░░  8.89%
+Markdown     1h 53m 11s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.65%
+TypeScript   1h 37m 52s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.16%
+Swift        1h 10m 15s    █░░░░░░░░░░░░░░░░░░░░░░░░  2.27%
 
 💼 Projects:
-crush        24h 9m 4s    ████████████░░░░░░░░░░░░░  44.77%
-imbue        7h 22m 33s   ████░░░░░░░░░░░░░░░░░░░░░  13.67%
-charm        5h 48m 3s    ███░░░░░░░░░░░░░░░░░░░░░░  10.75%
-cedarlogic   3h 37m 21s   ██░░░░░░░░░░░░░░░░░░░░░░░  6.72%
-crushling    2h 34m 37s   ██░░░░░░░░░░░░░░░░░░░░░░░  4.78%
+crush        26h 10m 49s   ███████████░░░░░░░░░░░░░░  43.06%
+imbue        8h 12m 32s    ████░░░░░░░░░░░░░░░░░░░░░  13.50%
+charm        5h 50m 3s     ███░░░░░░░░░░░░░░░░░░░░░░  9.60%
+fantasy      3h 50m 14s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.31%
+cedarlogic   3h 39m 21s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.01%
 
-Total: 36 hrs 35 mins
+Total: 39 hrs 47 mins
 ```
 
 #### 📮  Want to say hi?
