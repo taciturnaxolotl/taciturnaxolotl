@@ -7,8 +7,8 @@ When not doing school or working on a random project, I enjoy working on hardwar
 - [`userscripts`](https://github.com/taciturnaxolotl/userscripts) - _kieran's fancy userscripts_ **(1 day ago)**
 - [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(1 day ago)**
 - [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(1 day ago)**
-- [`zera`](https://github.com/taciturnaxolotl/zera) - _my new site v4?_ **(1 day ago)**
 - [`imbue`](https://github.com/taciturnaxolotl/imbue) - _oss media client for jellyfin and ios_ **(1 day ago)**
+- [`zera`](https://github.com/taciturnaxolotl/zera) - _my new site v4?_ **(1 day ago)**
 - [`turtle`](https://github.com/charmbracelet/turtle) - _🐢 The Charm™ Shell Toolkit_ **(2 days ago)**
 - [`slackline`](https://github.com/taciturnaxolotl/slackline) - _slack api for gleam_ **(2 days ago)**
 - [`crushling`](https://github.com/taciturnaxolotl/crushling) - _so cuuuuute 💖_ **(2 days ago)**
@@ -30,20 +30,20 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 ```text
 💾 Languages:
-unknown      39h 46m 2s    ████████████████████░░░░░  76.97%
-Go           4h 35m 42s    ███░░░░░░░░░░░░░░░░░░░░░░  8.89%
-Markdown     1h 53m 11s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.65%
-TypeScript   1h 37m 52s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.16%
-Swift        1h 10m 15s    █░░░░░░░░░░░░░░░░░░░░░░░░  2.27%
+unknown      39h 15m 5s    ███████████████████░░░░░░  74.57%
+Go           7h 1m 33s     ████░░░░░░░░░░░░░░░░░░░░░  13.35%
+Markdown     2h 19m 41s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.42%
+Swift        57m 20s       █░░░░░░░░░░░░░░░░░░░░░░░░  1.82%
+TypeScript   39m 26s       █░░░░░░░░░░░░░░░░░░░░░░░░  1.25%
 
 💼 Projects:
-crush        26h 10m 49s   ███████████░░░░░░░░░░░░░░  43.06%
-imbue        8h 12m 32s    ████░░░░░░░░░░░░░░░░░░░░░  13.50%
-charm        5h 50m 3s     ███░░░░░░░░░░░░░░░░░░░░░░  9.60%
-fantasy      3h 50m 14s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.31%
-cedarlogic   3h 39m 21s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.01%
+crush        27h 45m 57s   ████████████░░░░░░░░░░░░░  45.11%
+fantasy      9h 19m 21s    ████░░░░░░░░░░░░░░░░░░░░░  15.15%
+charm        5h 50m 0s     ███░░░░░░░░░░░░░░░░░░░░░░  9.48%
+imbue        5h 32m 5s     ███░░░░░░░░░░░░░░░░░░░░░░  8.99%
+cedarlogic   3h 41m 21s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.99%
 
-Total: 39 hrs 47 mins
+Total: 39 hrs 16 mins
 ```
 
 #### 📮  Want to say hi?
