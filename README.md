@@ -4,14 +4,14 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 #### 🏗️  The latest repos I've pushed to
 
+- [`holy-guacamole`](https://github.com/taciturnaxolotl/holy-guacamole) - _meltybrain avacado 🥑_ **(1 day ago)**
 - [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(2 days ago)**
-- [`imbue`](https://github.com/taciturnaxolotl/imbue) - _oss media client for jellyfin and ios_ **(3 days ago)**
 - [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(3 days ago)**
-- [`userscripts`](https://github.com/taciturnaxolotl/userscripts) - _kieran's fancy userscripts_ **(3 days ago)**
+- [`imbue`](https://github.com/taciturnaxolotl/imbue) - _oss media client for jellyfin and ios_ **(3 days ago)**
 - [`zera`](https://github.com/taciturnaxolotl/zera) - _my new site v4?_ **(3 days ago)**
+- [`userscripts`](https://github.com/taciturnaxolotl/userscripts) - _kieran's fancy userscripts_ **(3 days ago)**
 - [`turtle`](https://github.com/charmbracelet/turtle) - _🐢 The Charm™ Shell Toolkit_ **(4 days ago)**
 - [`slackline`](https://github.com/taciturnaxolotl/slackline) - _slack api for gleam_ **(4 days ago)**
-- [`turnout`](https://github.com/df1317/turnout) - _sir says fill out your availability_ **(6 days ago)**
 
 #### 📦  My latest projects
 
@@ -30,20 +30,20 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 ```text
 💾 Languages:
-unknown      56h 37m 16s   ██████████████████░░░░░░░  71.82%
-Go           14h 18m 37s   █████░░░░░░░░░░░░░░░░░░░░  18.15%
-Markdown     3h 13m 23s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.09%
-Swift        57m 20s       █░░░░░░░░░░░░░░░░░░░░░░░░  1.21%
-TypeScript   37m 26s       █░░░░░░░░░░░░░░░░░░░░░░░░  0.79%
+unknown      59h 18m 4s    ██████████████████░░░░░░░  70.56%
+Go           15h 40m 36s   █████░░░░░░░░░░░░░░░░░░░░  18.65%
+Markdown     3h 34m 13s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.25%
+Swift        57m 20s       █░░░░░░░░░░░░░░░░░░░░░░░░  1.14%
+C            39m 41s       █░░░░░░░░░░░░░░░░░░░░░░░░  0.79%
 
 💼 Projects:
-crush        30h 25m 16s   █████████░░░░░░░░░░░░░░░░  35.18%
-fantasy      28h 41m 35s   █████████░░░░░░░░░░░░░░░░  33.18%
-charm        5h 52m 0s     ██░░░░░░░░░░░░░░░░░░░░░░░  6.78%
-imbue        4h 31m 5s     ██░░░░░░░░░░░░░░░░░░░░░░░  5.23%
-cedarlogic   3h 43m 26s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.31%
+fantasy      31h 59m 24s   █████████░░░░░░░░░░░░░░░░  34.83%
+crush        29h 32m 46s   █████████░░░░░░░░░░░░░░░░  32.17%
+charm        5h 54m 5s     ██░░░░░░░░░░░░░░░░░░░░░░░  6.42%
+imbue        4h 21m 2s     ██░░░░░░░░░░░░░░░░░░░░░░░  4.74%
+cedarlogic   3h 43m 26s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.05%
 
-Total: 56 hrs 40 mins
+Total: 59 hrs 22 mins
 ```
 
 #### 📮  Want to say hi?
