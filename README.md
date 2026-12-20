@@ -4,7 +4,7 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 #### 🏗️  The latest repos I've pushed to
 
-- [`holy-guacamole`](https://github.com/taciturnaxolotl/holy-guacamole) - _meltybrain avacado 🥑_ **(1 day ago)**
+- [`holy-guacamole`](https://github.com/taciturnaxolotl/holy-guacamole) - _meltybrain avacado 🥑_ **(today)**
 - [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(2 days ago)**
 - [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(3 days ago)**
 - [`imbue`](https://github.com/taciturnaxolotl/imbue) - _oss media client for jellyfin and ios_ **(3 days ago)**
@@ -30,20 +30,20 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 ```text
 💾 Languages:
-unknown      60h 9m 45s    ██████████████████░░░░░░░  70.38%
-Go           16h 11m 29s   █████░░░░░░░░░░░░░░░░░░░░  18.94%
-Markdown     3h 36m 13s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.22%
-Swift        57m 20s       █░░░░░░░░░░░░░░░░░░░░░░░░  1.12%
-C            41m 42s       █░░░░░░░░░░░░░░░░░░░░░░░░  0.81%
+unknown          61h 21m 48s   ██████████████████░░░░░░░  70.36%
+Go               16h 24m 28s   █████░░░░░░░░░░░░░░░░░░░░  18.81%
+Markdown         3h 42m 8s     ██░░░░░░░░░░░░░░░░░░░░░░░  4.25%
+Swift            57m 20s       █░░░░░░░░░░░░░░░░░░░░░░░░  1.10%
+C                47m 42s       █░░░░░░░░░░░░░░░░░░░░░░░░  0.91%
 
 💼 Projects:
-fantasy      32h 29m 29s   █████████░░░░░░░░░░░░░░░░  34.95%
-crush        29h 54m 21s   █████████░░░░░░░░░░░░░░░░  32.17%
-charm        5h 54m 5s     ██░░░░░░░░░░░░░░░░░░░░░░░  6.35%
-imbue        4h 21m 2s     ██░░░░░░░░░░░░░░░░░░░░░░░  4.68%
-cedarlogic   3h 43m 26s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.01%
+fantasy          33h 0m 56s    █████████░░░░░░░░░░░░░░░░  34.87%
+crush            30h 1m 7s     ████████░░░░░░░░░░░░░░░░░  31.70%
+charm            5h 54m 5s     ██░░░░░░░░░░░░░░░░░░░░░░░  6.23%
+holy-guacamole   4h 39m 27s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.92%
+imbue            4h 21m 2s     ██░░░░░░░░░░░░░░░░░░░░░░░  4.59%
 
-Total: 60 hrs 16 mins
+Total: 61 hrs 30 mins
 ```
 
 #### 📮  Want to say hi?
