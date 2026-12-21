@@ -4,14 +4,14 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 #### 🏗️  The latest repos I've pushed to
 
-- [`holy-guacamole`](https://github.com/taciturnaxolotl/holy-guacamole) - _meltybrain avacado 🥑_ **(today)**
-- [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(2 days ago)**
-- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(3 days ago)**
-- [`imbue`](https://github.com/taciturnaxolotl/imbue) - _oss media client for jellyfin and ios_ **(3 days ago)**
-- [`zera`](https://github.com/taciturnaxolotl/zera) - _my new site v4?_ **(3 days ago)**
-- [`userscripts`](https://github.com/taciturnaxolotl/userscripts) - _kieran's fancy userscripts_ **(3 days ago)**
-- [`turtle`](https://github.com/charmbracelet/turtle) - _🐢 The Charm™ Shell Toolkit_ **(4 days ago)**
-- [`slackline`](https://github.com/taciturnaxolotl/slackline) - _slack api for gleam_ **(4 days ago)**
+- [`holy-guacamole`](https://github.com/taciturnaxolotl/holy-guacamole) - _meltybrain avacado 🥑_ **(1 day ago)**
+- [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(3 days ago)**
+- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(4 days ago)**
+- [`imbue`](https://github.com/taciturnaxolotl/imbue) - _oss media client for jellyfin and ios_ **(4 days ago)**
+- [`zera`](https://github.com/taciturnaxolotl/zera) - _my new site v4?_ **(4 days ago)**
+- [`userscripts`](https://github.com/taciturnaxolotl/userscripts) - _kieran's fancy userscripts_ **(4 days ago)**
+- [`turtle`](https://github.com/charmbracelet/turtle) - _🐢 The Charm™ Shell Toolkit_ **(5 days ago)**
+- [`slackline`](https://github.com/taciturnaxolotl/slackline) - _slack api for gleam_ **(5 days ago)**
 
 #### 📦  My latest projects
 
@@ -30,20 +30,20 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 ```text
 💾 Languages:
-unknown          61h 21m 48s   ██████████████████░░░░░░░  70.36%
-Go               16h 24m 28s   █████░░░░░░░░░░░░░░░░░░░░  18.81%
-Markdown         3h 42m 8s     ██░░░░░░░░░░░░░░░░░░░░░░░  4.25%
-Swift            57m 20s       █░░░░░░░░░░░░░░░░░░░░░░░░  1.10%
+unknown          61h 34m 59s   ██████████████████░░░░░░░  70.44%
+Go               16h 24m 28s   █████░░░░░░░░░░░░░░░░░░░░  18.77%
+Markdown         3h 42m 8s     ██░░░░░░░░░░░░░░░░░░░░░░░  4.23%
+Swift            57m 20s       █░░░░░░░░░░░░░░░░░░░░░░░░  1.09%
 C                47m 42s       █░░░░░░░░░░░░░░░░░░░░░░░░  0.91%
 
 💼 Projects:
-fantasy          33h 0m 56s    █████████░░░░░░░░░░░░░░░░  34.87%
-crush            30h 1m 7s     ████████░░░░░░░░░░░░░░░░░  31.70%
-charm            5h 54m 5s     ██░░░░░░░░░░░░░░░░░░░░░░░  6.23%
-holy-guacamole   4h 39m 27s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.92%
-imbue            4h 21m 2s     ██░░░░░░░░░░░░░░░░░░░░░░░  4.59%
+fantasy          33h 0m 56s    █████████░░░░░░░░░░░░░░░░  34.79%
+crush            30h 1m 7s     ████████░░░░░░░░░░░░░░░░░  31.63%
+charm            5h 54m 5s     ██░░░░░░░░░░░░░░░░░░░░░░░  6.22%
+holy-guacamole   4h 52m 39s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.14%
+imbue            4h 21m 2s     ██░░░░░░░░░░░░░░░░░░░░░░░  4.58%
 
-Total: 61 hrs 30 mins
+Total: 61 hrs 43 mins
 ```
 
 #### 📮  Want to say hi?
