@@ -6,11 +6,11 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 - [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(today)**
 - [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(today)**
-- [`holy-guacamole`](https://github.com/taciturnaxolotl/holy-guacamole) - _meltybrain avacado 🥑_ **(1 day ago)**
+- [`holy-guacamole`](https://github.com/taciturnaxolotl/holy-guacamole) - _meltybrain avacado 🥑_ **(today)**
+- [`catwalk`](https://github.com/charmbracelet/catwalk) - _🐈 A collection of LLM inference providers and models_ **(today)**
 - [`userscripts`](https://github.com/taciturnaxolotl/userscripts) - _kieran's fancy userscripts_ **(1 day ago)**
-- [`catwalk`](https://github.com/charmbracelet/catwalk) - _🐈 A collection of LLM inference providers and models_ **(1 day ago)**
-- [`imbue`](https://github.com/taciturnaxolotl/imbue) - _oss media client for jellyfin and ios_ **(5 days ago)**
 - [`zera`](https://github.com/taciturnaxolotl/zera) - _my new site v4?_ **(5 days ago)**
+- [`imbue`](https://github.com/taciturnaxolotl/imbue) - _oss media client for jellyfin and ios_ **(5 days ago)**
 - [`turtle`](https://github.com/charmbracelet/turtle) - _🐢 The Charm™ Shell Toolkit_ **(6 days ago)**
 
 #### 📦  My latest projects
@@ -30,20 +30,20 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 ```text
 💾 Languages:
-unknown          60h 2m 7s     █████████████████░░░░░░░░  67.17%
-Go               17h 43m 44s   █████░░░░░░░░░░░░░░░░░░░░  19.84%
-Markdown         4h 16m 58s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.79%
-Swift            1h 35m 50s    █░░░░░░░░░░░░░░░░░░░░░░░░  1.79%
-C                1h 12m 19s    █░░░░░░░░░░░░░░░░░░░░░░░░  1.35%
+unknown          63h 6m 15s    █████████████████░░░░░░░░  67.71%
+Go               18h 4m 40s    █████░░░░░░░░░░░░░░░░░░░░  19.40%
+Markdown         4h 29m 24s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.82%
+Swift            1h 35m 50s    █░░░░░░░░░░░░░░░░░░░░░░░░  1.71%
+C                1h 12m 19s    █░░░░░░░░░░░░░░░░░░░░░░░░  1.29%
 
 💼 Projects:
-fantasy          37h 17m 21s   ██████████░░░░░░░░░░░░░░░  38.13%
-crush            25h 11m 20s   ███████░░░░░░░░░░░░░░░░░░  25.76%
-holy-guacamole   6h 14m 21s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.38%
-charm            5h 54m 14s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.04%
-imbue            4h 55m 11s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.03%
+fantasy          39h 26m 41s   ██████████░░░░░░░░░░░░░░░  37.87%
+crush            27h 15m 30s   ███████░░░░░░░░░░░░░░░░░░  26.17%
+holy-guacamole   6h 52m 7s     ██░░░░░░░░░░░░░░░░░░░░░░░  6.59%
+charm            5h 56m 16s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.70%
+imbue            4h 55m 11s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.72%
 
-Total: 60 hrs 16 mins
+Total: 63 hrs 20 mins
 ```
 
 #### 📮  Want to say hi?
