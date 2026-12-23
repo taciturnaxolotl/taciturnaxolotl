@@ -4,9 +4,9 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 #### 🏗️  The latest repos I've pushed to
 
+- [`holy-guacamole`](https://github.com/taciturnaxolotl/holy-guacamole) - _meltybrain avacado 🥑_ **(today)**
 - [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(1 day ago)**
 - [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(1 day ago)**
-- [`holy-guacamole`](https://github.com/taciturnaxolotl/holy-guacamole) - _meltybrain avacado 🥑_ **(1 day ago)**
 - [`catwalk`](https://github.com/charmbracelet/catwalk) - _🐈 A collection of LLM inference providers and models_ **(1 day ago)**
 - [`userscripts`](https://github.com/taciturnaxolotl/userscripts) - _kieran's fancy userscripts_ **(2 days ago)**
 - [`zera`](https://github.com/taciturnaxolotl/zera) - _my new site v4?_ **(6 days ago)**
@@ -30,20 +30,20 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 ```text
 💾 Languages:
-unknown          61h 43m 46s   █████████████████░░░░░░░░  67.54%
-Go               18h 4m 40s    █████░░░░░░░░░░░░░░░░░░░░  19.78%
-Markdown         4h 27m 24s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.88%
-Swift            1h 44m 51s    █░░░░░░░░░░░░░░░░░░░░░░░░  1.91%
-C                1h 3m 58s     █░░░░░░░░░░░░░░░░░░░░░░░░  1.17%
+unknown          62h 30m 39s   █████████████████░░░░░░░░  67.79%
+Go               18h 4m 40s    █████░░░░░░░░░░░░░░░░░░░░  19.60%
+Markdown         4h 27m 24s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.83%
+Swift            1h 44m 51s    █░░░░░░░░░░░░░░░░░░░░░░░░  1.90%
+C                1h 3m 58s     █░░░░░░░░░░░░░░░░░░░░░░░░  1.16%
 
 💼 Projects:
-fantasy          39h 26m 43s   ██████████░░░░░░░░░░░░░░░  38.67%
-crush            26h 41m 47s   ███████░░░░░░░░░░░░░░░░░░  26.17%
-holy-guacamole   7h 36m 9s     ██░░░░░░░░░░░░░░░░░░░░░░░  7.45%
-charm            5h 56m 16s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.82%
-imbue            5h 1m 47s     ██░░░░░░░░░░░░░░░░░░░░░░░  4.93%
+fantasy          39h 26m 43s   ██████████░░░░░░░░░░░░░░░  38.35%
+crush            27h 15m 31s   ███████░░░░░░░░░░░░░░░░░░  26.50%
+holy-guacamole   7h 49m 54s    ██░░░░░░░░░░░░░░░░░░░░░░░  7.61%
+charm            5h 56m 16s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.77%
+imbue            5h 1m 47s     ██░░░░░░░░░░░░░░░░░░░░░░░  4.89%
 
-Total: 61 hrs 57 mins
+Total: 62 hrs 44 mins
 ```
 
 #### 📮  Want to say hi?
