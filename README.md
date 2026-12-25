@@ -4,10 +4,10 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 #### 🏗️  The latest repos I've pushed to
 
+- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(1 day ago)**
 - [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(1 day ago)**
 - [`holy-guacamole`](https://github.com/taciturnaxolotl/holy-guacamole) - _meltybrain avacado 🥑_ **(1 day ago)**
 - [`zera`](https://github.com/taciturnaxolotl/zera) - _my new site v4?_ **(1 day ago)**
-- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(3 days ago)**
 - [`catwalk`](https://github.com/charmbracelet/catwalk) - _🐈 A collection of LLM inference providers and models_ **(3 days ago)**
 - [`userscripts`](https://github.com/taciturnaxolotl/userscripts) - _kieran's fancy userscripts_ **(4 days ago)**
 - [`imbue`](https://github.com/taciturnaxolotl/imbue) - _oss media client for jellyfin and ios_ **(1 week ago)**
@@ -30,20 +30,20 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 ```text
 💾 Languages:
-unknown          59h 22m 30s   █████████████████░░░░░░░░  64.87%
-Go               15h 47m 49s   █████░░░░░░░░░░░░░░░░░░░░  17.26%
-Markdown         4h 57m 35s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.42%
-C                2h 48m 55s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.08%
-Python           2h 23m 48s    █░░░░░░░░░░░░░░░░░░░░░░░░  2.62%
+unknown          51h 8m 5s     █████████████████░░░░░░░░  66.37%
+Go               11h 56m 1s    ████░░░░░░░░░░░░░░░░░░░░░  15.49%
+Markdown         3h 46m 34s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.90%
+C                2h 48m 55s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.65%
+Python           2h 21m 43s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.07%
 
 💼 Projects:
-fantasy          39h 26m 43s   ███████████░░░░░░░░░░░░░░  40.42%
-crush            21h 3m 30s    ██████░░░░░░░░░░░░░░░░░░░  21.58%
-holy-guacamole   10h 12m 46s   ███░░░░░░░░░░░░░░░░░░░░░░  10.47%
-imbue            4h 59m 12s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.11%
-dots             2h 50m 41s    █░░░░░░░░░░░░░░░░░░░░░░░░  2.92%
+fantasy          31h 15m 29s   ██████████░░░░░░░░░░░░░░░  38.13%
+crush            15h 22m 34s   █████░░░░░░░░░░░░░░░░░░░░  18.76%
+holy-guacamole   10h 25m 5s    ████░░░░░░░░░░░░░░░░░░░░░  12.71%
+apple-sec        4h 38m 0s     ██░░░░░░░░░░░░░░░░░░░░░░░  5.65%
+tmp              2h 54m 6s     █░░░░░░░░░░░░░░░░░░░░░░░░  3.54%
 
-Total: 61 hrs 54 mins
+Total: 53 hrs 39 mins
 ```
 
 #### 📮  Want to say hi?
