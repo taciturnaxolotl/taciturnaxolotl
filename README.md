@@ -4,12 +4,12 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 #### 🏗️  The latest repos I've pushed to
 
-- [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(today)**
-- [`holy-guacamole`](https://github.com/taciturnaxolotl/holy-guacamole) - _meltybrain avacado 🥑_ **(today)**
-- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(2 days ago)**
-- [`catwalk`](https://github.com/charmbracelet/catwalk) - _🐈 A collection of LLM inference providers and models_ **(2 days ago)**
-- [`userscripts`](https://github.com/taciturnaxolotl/userscripts) - _kieran's fancy userscripts_ **(3 days ago)**
-- [`zera`](https://github.com/taciturnaxolotl/zera) - _my new site v4?_ **(1 week ago)**
+- [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(1 day ago)**
+- [`holy-guacamole`](https://github.com/taciturnaxolotl/holy-guacamole) - _meltybrain avacado 🥑_ **(1 day ago)**
+- [`zera`](https://github.com/taciturnaxolotl/zera) - _my new site v4?_ **(1 day ago)**
+- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(3 days ago)**
+- [`catwalk`](https://github.com/charmbracelet/catwalk) - _🐈 A collection of LLM inference providers and models_ **(3 days ago)**
+- [`userscripts`](https://github.com/taciturnaxolotl/userscripts) - _kieran's fancy userscripts_ **(4 days ago)**
 - [`imbue`](https://github.com/taciturnaxolotl/imbue) - _oss media client for jellyfin and ios_ **(1 week ago)**
 - [`turtle`](https://github.com/charmbracelet/turtle) - _🐢 The Charm™ Shell Toolkit_ **(1 week ago)**
 
@@ -23,27 +23,27 @@ When not doing school or working on a random project, I enjoy working on hardwar
 #### 🪧  The latest posts from [`dunkirk.sh`](https://dunkirk.sh)
 
 - [`Breaking macOS Screen Time for fun and profit`](https://dunkirk.sh/blog/screentime/) **(3 months ago)**
-- [`The Joy of Hardware`](https://dunkirk.sh/blog/joy-of-hardware/) **(4 months ago)**
+- [`The Joy of Hardware`](https://dunkirk.sh/blog/joy-of-hardware/) **(5 months ago)**
 - [`LLMs are like handwritten notes`](https://dunkirk.sh/blog/llms/) **(5 months ago)**
 
 #### 📡  My [_`hackatime`_](https://waka.hackclub.com) stats from this week
 
 ```text
 💾 Languages:
-unknown          57h 10m 40s   █████████████████░░░░░░░░  64.53%
-Go               15h 47m 49s   █████░░░░░░░░░░░░░░░░░░░░  17.83%
-Markdown         4h 49m 6s     ██░░░░░░░░░░░░░░░░░░░░░░░  5.44%
-C                2h 46m 55s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.14%
-Python           2h 23m 48s    █░░░░░░░░░░░░░░░░░░░░░░░░  2.71%
+unknown          59h 22m 30s   █████████████████░░░░░░░░  64.87%
+Go               15h 47m 49s   █████░░░░░░░░░░░░░░░░░░░░  17.26%
+Markdown         4h 57m 35s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.42%
+C                2h 48m 55s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.08%
+Python           2h 23m 48s    █░░░░░░░░░░░░░░░░░░░░░░░░  2.62%
 
 💼 Projects:
-fantasy          39h 26m 43s   ███████████░░░░░░░░░░░░░░  42.27%
-crush            21h 3m 30s    ██████░░░░░░░░░░░░░░░░░░░  22.57%
-holy-guacamole   10h 10m 46s   ███░░░░░░░░░░░░░░░░░░░░░░  10.91%
-imbue            4h 47m 56s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.14%
-dots             2h 50m 41s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.05%
+fantasy          39h 26m 43s   ███████████░░░░░░░░░░░░░░  40.42%
+crush            21h 3m 30s    ██████░░░░░░░░░░░░░░░░░░░  21.58%
+holy-guacamole   10h 12m 46s   ███░░░░░░░░░░░░░░░░░░░░░░  10.47%
+imbue            4h 59m 12s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.11%
+dots             2h 50m 41s    █░░░░░░░░░░░░░░░░░░░░░░░░  2.92%
 
-Total: 59 hrs 44 mins
+Total: 61 hrs 54 mins
 ```
 
 #### 📮  Want to say hi?
