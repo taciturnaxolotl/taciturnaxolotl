@@ -4,7 +4,7 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 #### 🏗️  The latest repos I've pushed to
 
-- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(1 day ago)**
+- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(today)**
 - [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(1 day ago)**
 - [`holy-guacamole`](https://github.com/taciturnaxolotl/holy-guacamole) - _meltybrain avacado 🥑_ **(1 day ago)**
 - [`zera`](https://github.com/taciturnaxolotl/zera) - _my new site v4?_ **(1 day ago)**
@@ -30,20 +30,20 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 ```text
 💾 Languages:
-unknown          51h 34m 8s    █████████████████░░░░░░░░  66.56%
-Go               11h 56m 1s    ████░░░░░░░░░░░░░░░░░░░░░  15.40%
-Markdown         3h 46m 34s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.87%
-C                2h 48m 55s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.63%
-Python           2h 21m 43s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.05%
+unknown          52h 27m 47s   █████████████████░░░░░░░░  66.92%
+Go               11h 56m 1s    ████░░░░░░░░░░░░░░░░░░░░░  15.22%
+Markdown         3h 48m 34s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.86%
+C                2h 48m 55s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.59%
+Python           2h 21m 43s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.01%
 
 💼 Projects:
-fantasy          31h 15m 29s   ██████████░░░░░░░░░░░░░░░  37.93%
-crush            15h 22m 34s   █████░░░░░░░░░░░░░░░░░░░░  18.66%
-holy-guacamole   10h 25m 5s    ████░░░░░░░░░░░░░░░░░░░░░  12.64%
-apple-sec        5h 4m 3s      ██░░░░░░░░░░░░░░░░░░░░░░░  6.15%
-tmp              2h 54m 6s     █░░░░░░░░░░░░░░░░░░░░░░░░  3.52%
+fantasy          31h 15m 29s   ██████████░░░░░░░░░░░░░░░  37.43%
+crush            15h 31m 6s    █████░░░░░░░░░░░░░░░░░░░░  18.58%
+holy-guacamole   10h 27m 5s    ████░░░░░░░░░░░░░░░░░░░░░  12.52%
+apple-sec        5h 55m 8s     ██░░░░░░░░░░░░░░░░░░░░░░░  7.09%
+tmp              2h 54m 6s     █░░░░░░░░░░░░░░░░░░░░░░░░  3.47%
 
-Total: 54 hrs 5 mins
+Total: 54 hrs 59 mins
 ```
 
 #### 📮  Want to say hi?
