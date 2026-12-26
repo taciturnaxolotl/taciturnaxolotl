@@ -4,14 +4,14 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 #### 🏗️  The latest repos I've pushed to
 
-- [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(today)**
+- [`imbue`](https://github.com/taciturnaxolotl/imbue) - _oss media client for jellyfin and ios_ **(today)**
 - [`wasup-chucks`](https://github.com/taciturnaxolotl/wasup-chucks) - _ios widget showing what is available at chucks_ **(today)**
+- [`cedarengine`](https://github.com/taciturnaxolotl/cedarengine) - _data_ **(today)**
+- [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(today)**
 - [`holy-guacamole`](https://github.com/taciturnaxolotl/holy-guacamole) - _meltybrain avacado 🥑_ **(today)**
+- [`glamour`](https://github.com/charmbracelet/glamour) - _Stylesheet-based markdown rendering for your CLI apps 💇🏻‍♀️_ **(today)**
 - [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(1 day ago)**
-- [`glamour`](https://github.com/charmbracelet/glamour) - _Stylesheet-based markdown rendering for your CLI apps 💇🏻‍♀️_ **(2 days ago)**
 - [`zera`](https://github.com/taciturnaxolotl/zera) - _my new site v4?_ **(2 days ago)**
-- [`catwalk`](https://github.com/charmbracelet/catwalk) - _🐈 A collection of LLM inference providers and models_ **(4 days ago)**
-- [`userscripts`](https://github.com/taciturnaxolotl/userscripts) - _kieran's fancy userscripts_ **(5 days ago)**
 
 #### 📦  My latest projects
 
@@ -30,20 +30,20 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 ```text
 💾 Languages:
-unknown          56h 23m 4s    ██████████████████░░░░░░░  71.52%
-Go               9h 27m 12s    ███░░░░░░░░░░░░░░░░░░░░░░  11.99%
-Markdown         3h 13m 2s     ██░░░░░░░░░░░░░░░░░░░░░░░  4.08%
-C                2h 48m 55s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.57%
-Python           2h 21m 43s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.00%
+unknown          59h 13m 21s   ██████████████████░░░░░░░  71.75%
+Go               9h 52m 33s    ███░░░░░░░░░░░░░░░░░░░░░░  11.97%
+Markdown         3h 26m 18s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.17%
+C                2h 48m 55s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.41%
+Python           2h 21m 43s    █░░░░░░░░░░░░░░░░░░░░░░░░  2.86%
 
 💼 Projects:
-fantasy          23h 16m 24s   ███████░░░░░░░░░░░░░░░░░░  27.44%
-apple-sec        18h 41m 2s    ██████░░░░░░░░░░░░░░░░░░░  22.03%
-crush            14h 5m 4s     █████░░░░░░░░░░░░░░░░░░░░  16.60%
-holy-guacamole   10h 40m 44s   ████░░░░░░░░░░░░░░░░░░░░░  12.59%
-dots             2h 54m 37s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.43%
+fantasy          23h 31m 47s   ███████░░░░░░░░░░░░░░░░░░  25.54%
+apple-sec        21h 27m 9s    ██████░░░░░░░░░░░░░░░░░░░  23.29%
+crush            16h 26m 29s   █████░░░░░░░░░░░░░░░░░░░░  17.85%
+holy-guacamole   10h 49m 17s   ███░░░░░░░░░░░░░░░░░░░░░░  11.75%
+dots             3h 17m 4s     █░░░░░░░░░░░░░░░░░░░░░░░░  3.57%
 
-Total: 58 hrs 54 mins
+Total: 61 hrs 45 mins
 ```
 
 #### 📮  Want to say hi?
