@@ -4,14 +4,14 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 #### 🏗️  The latest repos I've pushed to
 
-- [`cedarengine`](https://github.com/taciturnaxolotl/cedarengine) - _data_ **(1 day ago)**
-- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(1 day ago)**
-- [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(1 day ago)**
-- [`lipgloss`](https://github.com/charmbracelet/lipgloss) - _Style definitions for nice terminal layouts 👄_ **(1 day ago)**
-- [`prickly`](https://github.com/taciturnaxolotl/prickly) - _browser use! but slightly less prickly_ **(1 day ago)**
+- [`glamour`](https://github.com/charmbracelet/glamour) - _Stylesheet-based markdown rendering for your CLI apps 💇🏻‍♀️_ **(today)**
+- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(today)**
+- [`x`](https://github.com/charmbracelet/x) - _Charm experimental packages_ **(today)**
+- [`bubbletea`](https://github.com/charmbracelet/bubbletea) - _A powerful little TUI framework 🏗_ **(today)**
+- [`lipgloss`](https://github.com/charmbracelet/lipgloss) - _Style definitions for nice terminal layouts 👄_ **(today)**
+- [`ultraviolet`](https://github.com/charmbracelet/ultraviolet) - _Mystical terminal user interface primitives 🌈_ **(today)**
+- [`glow`](https://github.com/charmbracelet/glow) - _Render markdown on the CLI, with pizzazz! 💅🏻_ **(today)**
 - [`userscripts`](https://github.com/taciturnaxolotl/userscripts) - _kieran's fancy userscripts_ **(1 day ago)**
-- [`x`](https://github.com/charmbracelet/x) - _Charm experimental packages_ **(1 day ago)**
-- [`ultraviolet`](https://github.com/charmbracelet/ultraviolet) - _Mystical terminal user interface primitives 🌈_ **(1 day ago)**
 
 #### 📦  My latest projects
 
@@ -30,20 +30,20 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 ```text
 💾 Languages:
-unknown          60h 41m 20s   ████████████████████░░░░░  79.42%
-Markdown         3h 56m 52s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.17%
-Go               2h 39m 11s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.47%
-Python           2h 25m 21s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.17%
-C                2h 1m 1s      █░░░░░░░░░░░░░░░░░░░░░░░░  2.64%
+unknown          60h 18m 49s   █████████████████████░░░░  83.31%
+Markdown         3h 29m 9s     ██░░░░░░░░░░░░░░░░░░░░░░░  4.82%
+Python           2h 23m 21s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.30%
+C                1h 45m 11s    █░░░░░░░░░░░░░░░░░░░░░░░░  2.42%
+Go               1h 23m 8s     █░░░░░░░░░░░░░░░░░░░░░░░░  1.91%
 
 💼 Projects:
-apple-sec        35h 34m 22s   █████████░░░░░░░░░░░░░░░░  34.09%
-crush            24h 43m 24s   ██████░░░░░░░░░░░░░░░░░░░  23.69%
-fantasy          9h 29m 8s     ███░░░░░░░░░░░░░░░░░░░░░░  9.09%
-imbue            7h 18m 40s    ██░░░░░░░░░░░░░░░░░░░░░░░  7.01%
-holy-guacamole   5h 39m 26s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.42%
+apple-sec        35h 34m 22s   █████████░░░░░░░░░░░░░░░░  35.45%
+crush            27h 16m 6s    ███████░░░░░░░░░░░░░░░░░░  27.17%
+imbue            6h 40m 34s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.65%
+fantasy          6h 23m 47s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.37%
+holy-guacamole   4h 39m 48s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.65%
 
-Total: 63 hrs 6 mins
+Total: 62 hrs 39 mins
 ```
 
 #### 📮  Want to say hi?
