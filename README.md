@@ -30,20 +30,20 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 ```text
 💾 Languages:
-unknown       62h 22m 54s   █████████████████████░░░░  83.92%
+unknown       62h 26m 56s   █████████████████████░░░░  83.94%
 Markdown      3h 45m 40s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.06%
 Python        2h 23m 21s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.21%
 C             1h 45m 11s    █░░░░░░░░░░░░░░░░░░░░░░░░  2.36%
 Go            58m 36s       █░░░░░░░░░░░░░░░░░░░░░░░░  1.31%
 
 💼 Projects:
-apple-sec     35h 40m 22s   █████████░░░░░░░░░░░░░░░░  34.48%
-crush         30h 0m 58s    ████████░░░░░░░░░░░░░░░░░  29.01%
+apple-sec     35h 40m 22s   █████████░░░░░░░░░░░░░░░░  34.46%
+crush         30h 4m 59s    ████████░░░░░░░░░░░░░░░░░  29.06%
 imbue         6h 42m 21s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.48%
 dots          6h 32m 30s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.32%
 codebreaker   3h 50m 21s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.71%
 
-Total: 64 hrs 43 mins
+Total: 64 hrs 47 mins
 ```
 
 #### 📮  Want to say hi?
