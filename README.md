@@ -5,13 +5,13 @@ When not doing school or working on a random project, I enjoy working on hardwar
 #### 🏗️  The latest repos I've pushed to
 
 - [`lipgloss`](https://github.com/charmbracelet/lipgloss) - _Style definitions for nice terminal layouts 👄_ **(1 day ago)**
-- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(1 day ago)**
+- [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(1 day ago)**
+- [`x`](https://github.com/charmbracelet/x) - _Charm experimental packages_ **(1 day ago)**
+- [`glow`](https://github.com/charmbracelet/glow) - _Render markdown on the CLI, with pizzazz! 💅🏻_ **(1 day ago)**
+- [`ctf-bench`](https://github.com/taciturnaxolotl/ctf-bench) - _🚩 benchmaxing all the ctfs_ **(1 day ago)**
 - [`bubbletea`](https://github.com/charmbracelet/bubbletea) - _A powerful little TUI framework 🏗_ **(1 day ago)**
 - [`glamour`](https://github.com/charmbracelet/glamour) - _Stylesheet-based markdown rendering for your CLI apps 💇🏻‍♀️_ **(1 day ago)**
-- [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(1 day ago)**
 - [`ultraviolet`](https://github.com/charmbracelet/ultraviolet) - _Mystical terminal user interface primitives 🌈_ **(1 day ago)**
-- [`glow`](https://github.com/charmbracelet/glow) - _Render markdown on the CLI, with pizzazz! 💅🏻_ **(1 day ago)**
-- [`x`](https://github.com/charmbracelet/x) - _Charm experimental packages_ **(1 day ago)**
 
 #### 📦  My latest projects
 
@@ -30,20 +30,20 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 ```text
 💾 Languages:
-unknown     66h 52m 13s   █████████████████████░░░░  83.91%
-Markdown    3h 54m 16s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.90%
-Python      2h 23m 21s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.00%
-C           1h 45m 11s    █░░░░░░░░░░░░░░░░░░░░░░░░  2.20%
-Go          1h 27m 52s    █░░░░░░░░░░░░░░░░░░░░░░░░  1.84%
+unknown       62h 22m 54s   █████████████████████░░░░  83.92%
+Markdown      3h 45m 40s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.06%
+Python        2h 23m 21s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.21%
+C             1h 45m 11s    █░░░░░░░░░░░░░░░░░░░░░░░░  2.36%
+Go            58m 36s       █░░░░░░░░░░░░░░░░░░░░░░░░  1.31%
 
 💼 Projects:
-apple-sec   35h 40m 22s   ████████░░░░░░░░░░░░░░░░░  31.97%
-crush       32h 0m 56s    ████████░░░░░░░░░░░░░░░░░  28.70%
-dots        7h 7m 29s     ██░░░░░░░░░░░░░░░░░░░░░░░  6.39%
-imbue       6h 45m 0s     ██░░░░░░░░░░░░░░░░░░░░░░░  6.05%
-fantasy     6h 29m 2s     ██░░░░░░░░░░░░░░░░░░░░░░░  5.81%
+apple-sec     35h 40m 22s   █████████░░░░░░░░░░░░░░░░  34.48%
+crush         30h 0m 58s    ████████░░░░░░░░░░░░░░░░░  29.01%
+imbue         6h 42m 21s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.48%
+dots          6h 32m 30s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.32%
+codebreaker   3h 50m 21s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.71%
 
-Total: 69 hrs 13 mins
+Total: 64 hrs 43 mins
 ```
 
 #### 📮  Want to say hi?
