@@ -5,13 +5,13 @@ When not doing school or working on a random project, I enjoy working on hardwar
 #### 🏗️  The latest repos I've pushed to
 
 - [`status`](https://github.com/taciturnaxolotl/status) - _my own status page_ **(today)**
+- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(today)**
 - [`stoker`](https://github.com/taciturnaxolotl/stoker) - _super fast nix deploys_ **(today)**
+- [`ctf-bench`](https://github.com/taciturnaxolotl/ctf-bench) - _🚩 benchmaxing all the ctfs_ **(today)**
 - [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(today)**
-- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(1 day ago)**
 - [`pear`](https://github.com/taciturnaxolotl/pear) - _making recipe websites palatable again_ **(1 day ago)**
-- [`zera`](https://github.com/taciturnaxolotl/zera) - _my new site v4?_ **(1 day ago)**
 - [`holy-guacamole`](https://github.com/taciturnaxolotl/holy-guacamole) - _meltybrain avacado 🥑_ **(1 day ago)**
-- [`ctf-bench`](https://github.com/taciturnaxolotl/ctf-bench) - _🚩 benchmaxing all the ctfs_ **(1 day ago)**
+- [`zera`](https://github.com/taciturnaxolotl/zera) - _my new site v4?_ **(1 day ago)**
 
 #### 📦  My latest projects
 
@@ -30,20 +30,20 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 ```text
 💾 Languages:
-unknown       67h 4m 38s    ███████████████████████░░  88.36%
-Markdown      3h 23m 43s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.47%
-Go            1h 21m 0s     █░░░░░░░░░░░░░░░░░░░░░░░░  1.78%
-Swift         52m 29s       █░░░░░░░░░░░░░░░░░░░░░░░░  1.15%
-Python        52m 24s       █░░░░░░░░░░░░░░░░░░░░░░░░  1.15%
+unknown       69h 39m 53s   ███████████████████████░░  88.54%
+Markdown      3h 27m 43s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.40%
+Go            1h 27m 3s     █░░░░░░░░░░░░░░░░░░░░░░░░  1.84%
+Swift         52m 29s       █░░░░░░░░░░░░░░░░░░░░░░░░  1.11%
+Python        52m 24s       █░░░░░░░░░░░░░░░░░░░░░░░░  1.11%
 
 💼 Projects:
-apple-sec     35h 40m 22s   █████████░░░░░░░░░░░░░░░░  32.84%
-crush         33h 13m 49s   ████████░░░░░░░░░░░░░░░░░  30.59%
-dots          8h 8m 29s     ██░░░░░░░░░░░░░░░░░░░░░░░  7.50%
-imbue         6h 38m 53s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.12%
-codebreaker   3h 50m 21s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.53%
+apple-sec     35h 40m 22s   ████████░░░░░░░░░░░░░░░░░  31.60%
+crush         35h 0m 36s    ████████░░░░░░░░░░░░░░░░░  31.02%
+dots          9h 25m 37s    ███░░░░░░░░░░░░░░░░░░░░░░  8.35%
+imbue         6h 53m 19s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.10%
+codebreaker   3h 50m 21s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.40%
 
-Total: 67 hrs 42 mins
+Total: 70 hrs 17 mins
 ```
 
 #### 📮  Want to say hi?
