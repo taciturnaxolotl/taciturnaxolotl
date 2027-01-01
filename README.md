@@ -4,9 +4,9 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 #### 🏗️  The latest repos I've pushed to
 
-- [`x`](https://github.com/charmbracelet/x) - _Charm experimental packages_ **(today)**
-- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(today)**
 - [`bubbletea`](https://github.com/charmbracelet/bubbletea) - _A powerful little TUI framework 🏗_ **(today)**
+- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(today)**
+- [`x`](https://github.com/charmbracelet/x) - _Charm experimental packages_ **(today)**
 - [`imbue`](https://github.com/taciturnaxolotl/imbue) - _oss media client for jellyfin and ios_ **(1 day ago)**
 - [`ctf-bench`](https://github.com/taciturnaxolotl/ctf-bench) - _🚩 benchmaxing all the ctfs_ **(1 day ago)**
 - [`holy-guacamole`](https://github.com/taciturnaxolotl/holy-guacamole) - _meltybrain avacado 🥑_ **(1 day ago)**
@@ -30,20 +30,20 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 ```text
 💾 Languages:
-unknown     73h 50m 54s   ███████████████████████░░  90.37%
-Markdown    3h 41m 42s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.52%
-Go          1h 38m 12s    █░░░░░░░░░░░░░░░░░░░░░░░░  2.00%
+unknown     74h 16m 38s   ███████████████████████░░  90.42%
+Markdown    3h 41m 42s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.50%
+Go          1h 38m 12s    █░░░░░░░░░░░░░░░░░░░░░░░░  1.99%
 Nix         31m 4s        █░░░░░░░░░░░░░░░░░░░░░░░░  0.63%
 Python      29m 23s       █░░░░░░░░░░░░░░░░░░░░░░░░  0.60%
 
 💼 Projects:
-crush       41h 47m 17s   █████████░░░░░░░░░░░░░░░░  34.94%
-apple-sec   33h 9m 27s    ███████░░░░░░░░░░░░░░░░░░  27.72%
-dots        10h 39m 21s   ███░░░░░░░░░░░░░░░░░░░░░░  8.91%
-bubbletea   6h 20m 28s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.30%
-imbue       6h 1m 5s      ██░░░░░░░░░░░░░░░░░░░░░░░  5.03%
+crush       41h 47m 17s   █████████░░░░░░░░░░░░░░░░  34.81%
+apple-sec   33h 9m 27s    ███████░░░░░░░░░░░░░░░░░░  27.62%
+dots        10h 39m 21s   ███░░░░░░░░░░░░░░░░░░░░░░  8.88%
+bubbletea   6h 42m 12s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.58%
+imbue       6h 3m 5s      ██░░░░░░░░░░░░░░░░░░░░░░░  5.04%
 
-Total: 73 hrs 53 mins
+Total: 74 hrs 19 mins
 ```
 
 #### 📮  Want to say hi?
