@@ -4,14 +4,14 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 #### 🏗️  The latest repos I've pushed to
 
-- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(1 day ago)**
-- [`ctf-bench`](https://github.com/taciturnaxolotl/ctf-bench) - _🚩 benchmaxing all the ctfs_ **(1 day ago)**
-- [`bubbletea`](https://github.com/charmbracelet/bubbletea) - _A powerful little TUI framework 🏗_ **(1 day ago)**
-- [`canvas-mcp`](https://github.com/taciturnaxolotl/canvas-mcp) - _a fancy canvas mcp server!_ **(1 day ago)**
-- [`status`](https://github.com/taciturnaxolotl/status) - _my own status page_ **(1 day ago)**
-- [`stoker`](https://github.com/taciturnaxolotl/stoker) - _super fast nix deploys_ **(1 day ago)**
+- [`x`](https://github.com/charmbracelet/x) - _Charm experimental packages_ **(today)**
+- [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(today)**
+- [`bubbletea`](https://github.com/charmbracelet/bubbletea) - _A powerful little TUI framework 🏗_ **(today)**
 - [`imbue`](https://github.com/taciturnaxolotl/imbue) - _oss media client for jellyfin and ios_ **(1 day ago)**
-- [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(1 day ago)**
+- [`ctf-bench`](https://github.com/taciturnaxolotl/ctf-bench) - _🚩 benchmaxing all the ctfs_ **(1 day ago)**
+- [`holy-guacamole`](https://github.com/taciturnaxolotl/holy-guacamole) - _meltybrain avacado 🥑_ **(1 day ago)**
+- [`canvas-mcp`](https://github.com/taciturnaxolotl/canvas-mcp) - _a fancy canvas mcp server!_ **(1 day ago)**
+- [`stoker`](https://github.com/taciturnaxolotl/stoker) - _super fast nix deploys_ **(1 day ago)**
 
 #### 📦  My latest projects
 
@@ -30,20 +30,20 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 ```text
 💾 Languages:
-unknown       74h 55m 4s    ███████████████████████░░  88.30%
-Markdown      3h 58m 42s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.69%
-Go            1h 29m 4s     █░░░░░░░░░░░░░░░░░░░░░░░░  1.75%
-Python        1h 0m 24s     █░░░░░░░░░░░░░░░░░░░░░░░░  1.19%
-Swift         52m 29s       █░░░░░░░░░░░░░░░░░░░░░░░░  1.03%
+unknown     73h 50m 54s   ███████████████████████░░  90.37%
+Markdown    3h 41m 42s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.52%
+Go          1h 38m 12s    █░░░░░░░░░░░░░░░░░░░░░░░░  2.00%
+Nix         31m 4s        █░░░░░░░░░░░░░░░░░░░░░░░░  0.63%
+Python      29m 23s       █░░░░░░░░░░░░░░░░░░░░░░░░  0.60%
 
 💼 Projects:
-crush         39h 13m 52s   █████████░░░░░░░░░░░░░░░░  32.01%
-apple-sec     35h 40m 22s   ████████░░░░░░░░░░░░░░░░░  29.10%
-dots          10h 47m 43s   ███░░░░░░░░░░░░░░░░░░░░░░  8.81%
-imbue         6h 58m 16s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.69%
-codebreaker   3h 50m 21s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.13%
+crush       41h 47m 17s   █████████░░░░░░░░░░░░░░░░  34.94%
+apple-sec   33h 9m 27s    ███████░░░░░░░░░░░░░░░░░░  27.72%
+dots        10h 39m 21s   ███░░░░░░░░░░░░░░░░░░░░░░  8.91%
+bubbletea   6h 20m 28s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.30%
+imbue       6h 1m 5s      ██░░░░░░░░░░░░░░░░░░░░░░░  5.03%
 
-Total: 75 hrs 33 mins
+Total: 73 hrs 53 mins
 ```
 
 #### 📮  Want to say hi?
