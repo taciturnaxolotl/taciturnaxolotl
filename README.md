@@ -4,14 +4,14 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 #### 🏗️  The latest repos I've pushed to
 
+- [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(today)**
 - [`x`](https://github.com/charmbracelet/x) - _Charm experimental packages_ **(1 day ago)**
 - [`crush`](https://github.com/charmbracelet/crush) - _Glamourous agentic coding for all 💘_ **(1 day ago)**
 - [`bubbletea`](https://github.com/charmbracelet/bubbletea) - _A powerful little TUI framework 🏗_ **(1 day ago)**
 - [`imbue`](https://github.com/taciturnaxolotl/imbue) - _oss media client for jellyfin and ios_ **(1 day ago)**
 - [`ctf-bench`](https://github.com/taciturnaxolotl/ctf-bench) - _🚩 benchmaxing all the ctfs_ **(2 days ago)**
-- [`holy-guacamole`](https://github.com/taciturnaxolotl/holy-guacamole) - _meltybrain avacado 🥑_ **(2 days ago)**
 - [`canvas-mcp`](https://github.com/taciturnaxolotl/canvas-mcp) - _a fancy canvas mcp server!_ **(2 days ago)**
-- [`dots`](https://github.com/taciturnaxolotl/dots) - _Kieran's opinionated (and ever expanding) nix config_ **(2 days ago)**
+- [`holy-guacamole`](https://github.com/taciturnaxolotl/holy-guacamole) - _meltybrain avacado 🥑_ **(2 days ago)**
 
 #### 📦  My latest projects
 
@@ -30,20 +30,20 @@ When not doing school or working on a random project, I enjoy working on hardwar
 
 ```text
 💾 Languages:
-unknown     75h 54m 41s   ███████████████████████░░  90.29%
-Markdown    3h 45m 42s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.47%
-Go          1h 47m 17s    █░░░░░░░░░░░░░░░░░░░░░░░░  2.13%
-Nix         33m 38s       █░░░░░░░░░░░░░░░░░░░░░░░░  0.67%
-Python      29m 23s       █░░░░░░░░░░░░░░░░░░░░░░░░  0.58%
+unknown     67h 20m 27s   ███████████████████████░░  89.46%
+Markdown    3h 39m 42s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.86%
+Go          1h 45m 17s    █░░░░░░░░░░░░░░░░░░░░░░░░  2.33%
+Nix         31m 38s       █░░░░░░░░░░░░░░░░░░░░░░░░  0.70%
+Python      29m 23s       █░░░░░░░░░░░░░░░░░░░░░░░░  0.65%
 
 💼 Projects:
-crush       43h 8m 18s    █████████░░░░░░░░░░░░░░░░  35.39%
-apple-sec   33h 9m 27s    ███████░░░░░░░░░░░░░░░░░░  27.20%
-dots        10h 46m 17s   ███░░░░░░░░░░░░░░░░░░░░░░  8.84%
-bubbletea   6h 48m 30s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.59%
-imbue       6h 14m 20s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.12%
+crush       39h 36m 37s   ██████████░░░░░░░░░░░░░░░  36.21%
+apple-sec   25h 0m 41s    ██████░░░░░░░░░░░░░░░░░░░  22.86%
+dots        10h 39m 10s   ███░░░░░░░░░░░░░░░░░░░░░░  9.74%
+bubbletea   6h 48m 30s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.22%
+imbue       6h 20m 52s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.80%
 
-Total: 75 hrs 57 mins
+Total: 67 hrs 23 mins
 ```
 
 #### 📮  Want to say hi?
